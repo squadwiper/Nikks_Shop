@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Nikks Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo-link">
+            <div class="logo">
+                Nikks <span>Shop</span>
+            </div>
+        </a>
+        <nav>
+            <a href="#">Login</a>
+            <a href="#">Signup</a>
+            <a href="cart.html" class="cart-button">Cart</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="checkout-page">
+            <h2>Checkout</h2>
+            <div class="checkout-container">
+                <div class="shipping-address">
+                    <h3>Shipping Address</h3>
+                    <form id="shipping-form">
+                        <input type="text" placeholder="Full Name" required>
+                        <textarea placeholder="Full Address (House No, Street, Landmark)" required rows="3"></textarea>
+                        <input type="text" placeholder="City" required>
+                        <input type="text" placeholder="Pincode" required>
+                        <input type="tel" placeholder="Mobile Number" required>
+                    </form>
+                </div>
+
+                <div class="checkout-summary">
+                    <h3>Your Order</h3>
+                    <div id="checkout-items-summary">
+                        </div>
+                    <hr>
+                    <div class="summary-line total">
+                        <span>Total Amount</span>
+                        <span id="checkout-total-price">$0.00</span>
+                    </div>
+                    <button id="place-order-btn" class="checkout-btn">Place Order (Cash on Delivery)</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>

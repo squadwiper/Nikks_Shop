@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Products - Nikks Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo-link">
+            <div class="logo">Nikks <span>Shop</span></div>
+        </a>
+        <nav>
+             </nav>
+    </header>
+
+    <main class="admin-panel">
+        <aside class="admin-sidebar">
+            <h2>Admin Menu</h2>
+            <a href="admin.html">Dashboard</a>
+            <a href="manage-products.html" class="active">Manage Products</a>
+            <a href="manage-orders.html">Manage Orders</a>
+        </aside>
+        <section class="admin-content">
+            <h1>Manage Products</h1>
+            <a href="add-product.html" class="add-new-btn">Add New Product</a>
+            <table id="products-table">
+                <thead>
+                    <tr>
+                        <th>Product Name</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="products-table-body">
+                    </tbody>
+            </table>
+        </section>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
