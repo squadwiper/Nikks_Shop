@@ -20,7 +20,7 @@ mongoose.connect(dbURI)
     .catch(err => console.log('❌ Database connection error:', err));
 
 // --- Middleware ---
-app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static(path.join(__dirname, 'Public')));
 app.use(express.json());
 app.use(cookieParser());
 app.use(session({ secret: 'a_secret_key_to_sign_the_cookie', resave: false, saveUninitialized: false, cookie: { maxAge: 1000 * 60 * 60 * 24 } }));
