@@ -5,9 +5,9 @@ const bcrypt = require('bcrypt');
 const cookieParser = require('cookie-parser');
 const session = require('express-session');
 
-const Product = require('./models/product');
-const User = require('./models/user');
-const Order = require('./models/order');
+const Product = require('./Models/product');
+const User = require('./Models/user');
+const Order = require('./Models/order');
 
 const app = express();
 const PORT = 3000;
